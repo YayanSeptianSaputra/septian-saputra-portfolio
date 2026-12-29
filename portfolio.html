@@ -411,8 +411,8 @@
 
     <div class="stats" style="margin-top:2.2rem">
       <div class="stat pm"><div class="n" data-count="943">0</div><div class="l">API endpoints inventoried</div></div>
-      <div class="stat qa"><div class="n" data-count="301">0</div><div class="l">automated tests committed</div></div>
-      <div class="stat qa"><div class="n" data-count="42">0</div><div class="l">mobile flows (Maestro)</div></div>
+      <div class="stat qa"><div class="n" data-count="551">0</div><div class="l">automated tests committed</div></div>
+      <div class="stat qa"><div class="n" data-count="47">0</div><div class="l">mobile flows (Maestro)</div></div>
       <div class="stat qa"><div class="n" data-text="02:00">02:00</div><div class="l">daily CI run, WIB</div></div>
       <div class="stat qa"><div class="n" data-count="6">0</div><div class="l">features verified in prod</div></div>
       <div class="stat pm"><div class="n" data-count="2">0</div><div class="l">PRDs shipped</div></div>
@@ -420,6 +420,32 @@
     <div style="margin-top:1.6rem"><a class="cta-btn" href="#demo">&#9654; Watch the automation run (2 min)</a></div>
   </div>
 </div>
+
+<!-- ============ Recent: before and after ============ -->
+<section class="block" id="recent">
+  <div class="wrap">
+    <div class="sec-eyebrow rv">Q4 2026 · before and after</div>
+    <h2 class="rv">From manual checking to a system the team can read</h2>
+    <div class="steps rv">
+      <div class="step">
+        <div class="num">1</div>
+        <div><h4>Testing: manual regression &rarr; automated every night</h4><p>Regressions used to be caught by manual QA only. Now an API suite runs at 02:00 WIB every day and production releases are verified by their own guarded suite.</p></div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div><h4>Planning: scattered status &rarr; one view</h4><p>Built a daily brief and a status dashboard that pull from Jira, the client issue tracker and git, and planned sprints with a buffer based on actual incoming-issue volume. One sprint closed with 60 of 62 tickets done.</p></div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div><h4>Client issues: missed or duplicated &rarr; matched before filing</h4><p>In one clean-up pass, 17 new tickets were filed and 12 issues matched to existing ones, with no duplicates.</p></div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div><h4>Partner integration: a question from a prospect &rarr; a documented API</h4><p>Led a payroll-calculation open API from requirement gathering and gap analysis to ready for production, with written API documentation.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ============ Demo video ============ -->
 <section class="block" id="demo">
@@ -472,7 +498,7 @@
   <div class="wrap">
     <div class="sec-eyebrow rv">01 · Platform</div>
     <h2 class="rv">API Regression &amp; Production Verification Platform</h2>
-    <p class="lede rv">StafBook's backend shipped with no real test safety net — ~37 unit tests on an in-memory database, and a deploy pipeline with no test stage. Regressions were only ever caught by manual QA. Starting July 2026, I designed and built an automated regression platform to close that gap — everything below, in about two months.</p>
+    <p class="lede rv">StafBook's backend shipped with no real test safety net — ~37 unit tests on an in-memory database, and a deploy pipeline with no test stage. Regressions were only ever caught by manual QA. Starting July 2026, I designed and built an automated regression platform to close that gap — with the first version running in about two months.</p>
 
     <div class="steps rv">
       <div class="step">
@@ -493,7 +519,7 @@
       </div>
       <div class="step">
         <div class="num">5</div>
-        <div><h4>Everything committed, traceable to a ticket</h4><p>As of 2 Oct 2026 the repository holds <b>301 automated tests across 64 specs</b> — 174 web end-to-end, 95 API regression, 32 production post-deploy — plus <b>42 Maestro mobile flows</b>. Each ticket has a test-case document (<b>31 documents, 239 documented test cases</b>) that points to the spec which runs it; known-bad behaviour is pinned as expected-failure tests until the fix lands, and defects are logged with reproduction steps. 202 commits in about six weeks.</p></div>
+        <div><h4>Everything committed, traceable to a ticket</h4><p>As of 29 Dec 2026 Playwright lists <b>551 automated tests</b> — 216 web end-to-end, 103 API regression, 232 production post-deploy checks — plus <b>47 Maestro mobile flows</b>. Tickets carry test-case documents that point to the spec which runs them; known-bad behaviour is pinned as expected-failure tests until the fix lands, and defects are logged with reproduction steps. 745 commits since August 2026.</p></div>
       </div>
     </div>
 
@@ -648,7 +674,7 @@
         <div><h4>Executive reporting</h4><p>Weekly Product &amp; Engineering updates, tailored to three formats — full deck, chat-length summary, and email. Sprint reports plain enough for non-engineers: per-feature status, issues to fix first, and the decision needed from the PM.</p><div class="evidence-row"><a class="evidence-link" href="https://claude.ai/artifact/74DQ3uoMPj466mDg24jngm" target="_blank" rel="noopener">↗ Sprint 47 Progress Report</a></div></div>
       </div>
     </div>
-    <p class="lede rv" style="margin-top:1.6rem;font-size:.92rem">Track record: <b>1,674 of the team's 4,574 Jira issues filed (36%)</b> — the highest volume of any teammate — sustained from manual QA days through today. Authored and signed off structured test cases across <b>33 sprints of UAT and 12 sprints of SIT</b>.</p>
+    <p class="lede rv" style="margin-top:1.6rem;font-size:.92rem">Track record: <b>1,674 of the team's 4,574 Jira issues filed (36%, counted Oct 2026)</b> — the highest volume of any teammate — sustained from manual QA days through today. Authored and signed off structured test cases across <b>33 sprints of UAT and 12 sprints of SIT</b>.</p>
   </div>
 </section>
 

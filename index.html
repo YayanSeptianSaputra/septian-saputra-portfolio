@@ -623,10 +623,10 @@ var GREETING_AUDIO_B64 = "SUQzBAAAAAEBflRTU0UAAAAOAAADTGF2ZjYwLjE2LjEwMUdFT0IAAQ
       '};',
       '',
       'async function boot() {',
-      '  await suite.web();     // 174 tests',
-      '  await suite.api();     // 95 tests',
-      '  await suite.prod();    // 32 tests',
-      '  await suite.mobile();  // 42 flows',
+      '  await suite.web();     // 216 tests',
+      '  await suite.api();     // 103 tests',
+      '  await suite.prod();    // 232 tests',
+      '  await suite.mobile();  // 47 flows',
       '  return render(septian);',
       '}',
       '',
@@ -679,8 +679,8 @@ var GREETING_AUDIO_B64 = "SUQzBAAAAAEBflRTU0UAAAAOAAADTGF2ZjYwLjE2LjEwMUdFT0IAAQ
       var d = document.createElement('div'); d.innerHTML = html; termEl.appendChild(d);
     }
     function termUpTo(p){
-      if (termStage < 1 && p >= 0.86) { termStage = 1; termLine('<span class="ok">✓</span> 301 tests passed <span class="dim">· 64 specs</span>'); flashPulse(); }
-      if (termStage < 2 && p >= 0.92) { termStage = 2; termLine('<span class="ok">✓</span> 42 mobile flows <span class="dim">· maestro</span>'); }
+      if (termStage < 1 && p >= 0.86) { termStage = 1; termLine('<span class="ok">✓</span> 551 tests listed <span class="dim">· web, API, prod</span>'); flashPulse(); }
+      if (termStage < 2 && p >= 0.92) { termStage = 2; termLine('<span class="ok">✓</span> 47 mobile flows <span class="dim">· maestro</span>'); }
       if (termStage < 3 && p >= 0.97) { termStage = 3; termLine('<span class="pr">●</span> profile ready'); }
     }
 
@@ -859,8 +859,8 @@ var GREETING_AUDIO_B64 = "SUQzBAAAAAEBflRTU0UAAAAOAAADTGF2ZjYwLjE2LjEwMUdFT0IAAQ
 
     <div class="stats">
       <div class="stat pm"><div class="n" data-count="943">0</div><div class="l">API endpoints inventoried</div></div>
-      <div class="stat qa"><div class="n" data-count="301">0</div><div class="l">automated tests committed</div></div>
-      <div class="stat qa"><div class="n" data-count="42">0</div><div class="l">mobile flows (Maestro)</div></div>
+      <div class="stat qa"><div class="n" data-count="551">0</div><div class="l">automated tests committed</div></div>
+      <div class="stat qa"><div class="n" data-count="47">0</div><div class="l">mobile flows (Maestro)</div></div>
       <div class="stat qa"><div class="n" data-text="02:00">02:00</div><div class="l">daily CI run, WIB</div></div>
       <div class="stat qa"><div class="n" data-count="6">0</div><div class="l">features verified in prod</div></div>
       <div class="stat pm"><div class="n" data-count="2">0</div><div class="l">PRDs shipped</div></div>
@@ -893,7 +893,7 @@ var GREETING_AUDIO_B64 = "SUQzBAAAAAEBflRTU0UAAAAOAAADTGF2ZjYwLjE2LjEwMUdFT0IAAQ
         <h3><span class="ic"></span>QA Automation Lead</h3>
         <ul>
           <li>Facilitate <b>SIT and UAT</b> cycles before every release, coordinating sign-off across engineering, product, and clients.</li>
-          <li>Built a <b>943-endpoint</b> API regression platform from zero, running daily in CI — now <b>301 committed automated tests</b> across web E2E, API, and production post-deploy, plus <b>42 Maestro mobile flows</b>.</li>
+          <li>Built a <b>943-endpoint</b> API regression platform from zero, running daily in CI — now <b>551 automated tests</b> across web E2E, API, and production post-deploy, plus <b>47 Maestro mobile flows</b>.</li>
           <li>Own a safety-gated suite that verifies releases <b>live on production</b>.</li>
           <li>Write independent tax-calculation oracles from regulation text — not copied from the app.</li>
           <li>Find defects other people miss: a 24-hour payroll miscalculation caught before it shipped.</li>
@@ -912,7 +912,7 @@ var GREETING_AUDIO_B64 = "SUQzBAAAAAEBflRTU0UAAAAOAAADTGF2ZjYwLjE2LjEwMUdFT0IAAQ
       <div class="card rv">
         <span class="tag">Platform</span>
         <h3>API Regression &amp; Production Verification</h3>
-        <p>StafBook's backend had ~37 unit tests and no test stage in its deploy pipeline. I inventoried 943 endpoints, built a tiered regression suite with a 3-way data-safety architecture, and wired it into daily CI with automatic, duplicate-free Jira bug filing. As of 2 Oct 2026 the repo holds <b>301 automated tests in 64 specs</b> (174 web E2E, 95 API regression, 32 production post-deploy), tied to <b>31 test-case documents covering 239 documented test cases</b>.</p>
+        <p>StafBook's backend had ~37 unit tests and no test stage in its deploy pipeline. I inventoried 943 endpoints, built a tiered regression suite with a 3-way data-safety architecture, and wired it into daily CI with automatic, duplicate-free Jira bug filing. As of 29 Dec 2026 Playwright lists <b>551 automated tests</b> (216 web E2E, 103 API regression, 232 production post-deploy checks), traceable to test-case documents and Jira tickets.</p>
         <div class="metrics">
           <div class="m"><span class="v">30+</span><span class="k">defects found via code review</span></div>
           <div class="m"><span class="v">02:00</span><span class="k">daily run, WIB</span></div>

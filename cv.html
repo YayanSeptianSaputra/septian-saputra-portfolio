@@ -492,17 +492,19 @@
       <li>Partnered with backend engineering on code review for a tax-compliance release (25 commits, annual tax-slip calculation logic), surfacing calculation-accuracy findings ahead of release.</li>
       <li>Led the team's transition from Scrum to Scrumban: designed an 8-column Jira workflow board with WIP limits and component-based swimlanes, and automated CX ticket intake via an Airtable–Jira webhook integration.</li>
       <li>Ran vendor evaluations for AI coding and support tooling.</li>
+      <li>Led a payroll-calculation open API for an external partner from requirement gathering and gap analysis to ready for production (Oct–Nov 2026).</li>
+      <li>Built PM automation (daily brief, status dashboard, client-issue to Jira matching); closed a sprint with 60 of 62 tickets done.</li>
     </ul>
 
     <div class="xp-cat qa rv">QA Automation &amp; Test Engineering (built since July 2026)</div>
     <ul class="xp-list rv">
-      <li>Filed 1,674 of the team's 4,574 Jira issues (36%) — the highest volume of any teammate — spanning bug reports, requirements, and QA tickets, sustained from manual QA days through today.</li>
+      <li>Filed 1,674 of the team's 4,574 Jira issues (36%, counted Oct 2026) — the highest volume of any teammate — spanning bug reports, requirements, and QA tickets, sustained from manual QA days through today.</li>
       <li>Facilitate SIT and UAT cycles before every release, coordinating cross-functional sign-off between engineering, product, and client stakeholders — authored and signed off structured test cases (positive/negative, expected vs. actual) across 33 sprints of UAT and 12 sprints of SIT.</li>
       <li>Designed and built a 943-endpoint API regression platform for StafBook's HR/payroll backend (Playwright + TypeScript), running daily via CI (GitHub Actions, 02:00 WIB) with automatic, duplicate-free Jira bug filing.</li>
       <li>Engineered a 3-tier test-data architecture (read-only / write-safe / destructive) to run safe regression against a shared staging environment without corrupting production-bound data.</li>
       <li>Built and verified a production post-deployment suite (live on app.stafbook.com) under strict safety guards; proved 6+ feature releases directly on production — payroll prorata, tax withholding (PPh21/BPA1), and attendance changes.</li>
       <li>Surfaced 30+ candidate defects through systematic backend code analysis prior to runtime testing, and identified a critical payroll calculation bug (offboard + rehire mid-cycle) through reverse simulation.</li>
-      <li>Own 301 committed automated tests across 64 specs (Playwright + TypeScript: 174 web end-to-end, 95 API regression, 32 production post-deploy) and 42 mobile flows (Maestro/Android); maintain 31 test-case documents covering 239 documented test cases, each traceable to a Jira ticket and the spec that runs it.</li>
+      <li>Own 551 automated tests (Playwright + TypeScript: 216 web end-to-end, 103 API regression, 232 production post-deploy checks; counted 29 Dec 2026) and 47 mobile flows (Maestro/Android), with test-case documents traceable to Jira tickets and specs.</li>
       <li>UI testing across web and mobile: Playwright end-to-end specs, Maestro flows for Android, and AI-agent-driven browser automation (Claude in Chrome) that navigates and interacts with the UI autonomously for exploratory and regression checks.</li>
       <li>Built independent calculation oracles for Indonesian payroll tax (PPh21 TER &amp; Pasal 17 progressive brackets) written from regulation text, not copied from the system under test.</li>
       <li>Designed a single-source-of-truth reporting pipeline: one JSON file generates a live web dashboard, a Google Sheet, and an 11-tab Excel archive, with pass/fail computed automatically rather than hand-typed.</li>
